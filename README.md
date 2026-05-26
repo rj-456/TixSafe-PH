@@ -67,5 +67,5 @@ Contract ID: CAQ3PW2MQM54F7NWJ6KEIAEN3QFWJKSR7XHM7AQ32O732NAJ6ZB6J6UX
 ## LINK
 Link: https://stellar.expert/explorer/testnet/contract/CAQ3PW2MQM54F7NWJ6KEIAEN3QFWJKSR7XHM7AQ32O732NAJ6ZB6J6UX
 
-## IMAGE
-![alt text](image.png)
+## IMAGE SCREENSHOT
+![alt text](image.png) 
